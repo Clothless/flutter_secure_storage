@@ -58,7 +58,7 @@ public class StorageCipherImplementationAES18 implements StorageCipher {
     }
 
     protected Cipher getCipher() throws Exception {
-        return Cipher.getInstance("AES/CBC/PKCS7Padding");
+        return Cipher.getInstance("AES/GCM/NoPadding");
     }
 
     @Override
